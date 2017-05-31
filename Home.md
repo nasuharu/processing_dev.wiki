@@ -1,6 +1,7 @@
-Welcome to the processing_dev wiki!
+Welcome to the processing_dev wiki!  
+h4 金沢工業大学proxyの設定
 git config --global http.proxy http://wwwproxy.kanazawa-it.ac.jp:8080/  
 git config --global https.proxy https://wwwproxy.kanazawa-it.ac.jp:8080/  
-
+h4 プロキシの削除
 git config --global https.proxy ''  
 git config --global http.proxy ''  
